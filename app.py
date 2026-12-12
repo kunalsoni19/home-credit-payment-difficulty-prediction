@@ -64,10 +64,10 @@ with st.form("prediction_form"):
     with col2:
         st.subheader("💰 Loan & Income Details")
         contract_type = st.selectbox("Loan Contract Type", ["Cash loans", "Revolving loans"])
-        amt_income = st.number_input("Annual Income ($)", min_value=10000.0, max_value=2000000.0, value=150000.0, step=5000.0)
-        amt_credit = st.number_input("Requested Credit Amount ($)", min_value=10000.0, max_value=4000000.0, value=500000.0, step=10000.0)
-        amt_annuity = st.number_input("Annual Loan Annuity ($)", min_value=1000.0, max_value=300000.0, value=25000.0, step=1000.0)
-        amt_goods_price = st.number_input("Goods Price ($)", min_value=10000.0, max_value=4000000.0, value=450000.0, step=10000.0)
+        amt_income = st.number_input("Annual Income (₹)", min_value=10000.0, max_value=2000000.0, value=150000.0, step=5000.0)
+        amt_credit = st.number_input("Requested Credit Amount (₹)", min_value=10000.0, max_value=4000000.0, value=500000.0, step=10000.0)
+        amt_annuity = st.number_input("Annual Loan Annuity (₹)", min_value=1000.0, max_value=300000.0, value=25000.0, step=1000.0)
+        amt_goods_price = st.number_input("Goods Price (₹)", min_value=10000.0, max_value=4000000.0, value=450000.0, step=10000.0)
         region_rating = st.selectbox("Region Rating (1 = Best, 3 = Worst)", [1, 2, 3], index=1)
 
     with col3:
@@ -76,8 +76,8 @@ with st.form("prediction_form"):
         ext_source_2 = st.slider("External Credit Score 2", 0.0, 1.0, 0.55, 0.01)
         ext_source_3 = st.slider("External Credit Score 3", 0.0, 1.0, 0.50, 0.01)
         bureau_loan_count = st.number_input("Past Credit Bureau Loans", min_value=0, max_value=50, value=3)
-        bureau_total_credit = st.number_input("Total Bureau Credit ($)", min_value=0.0, max_value=5000000.0, value=200000.0, step=10000.0)
-        bureau_total_debt = st.number_input("Total Bureau Debt ($)", min_value=0.0, max_value=5000000.0, value=50000.0, step=5000.0)
+        bureau_total_credit = st.number_input("Total Bureau Credit (₹)", min_value=0.0, max_value=5000000.0, value=200000.0, step=10000.0)
+        bureau_total_debt = st.number_input("Total Bureau Debt (₹)", min_value=0.0, max_value=5000000.0, value=50000.0, step=5000.0)
         prev_app_count = st.number_input("Previous Home Credit Applications", min_value=0, max_value=50, value=2)
 
     submitted = st.form_submit_button("🔍 Predict Payment Difficulty Risk", use_container_width=True)
